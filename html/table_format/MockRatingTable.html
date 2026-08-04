@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>MockRatingTable</title>
+	<style>
+		:root{--purple:#7a0a7a;--caption-bg:#dedede;--caption-color:#0b2f86}
+		body{font-family: 'Segoe UI', Tahoma, sans-serif; margin:18px}
+		table{width:100%;border-collapse:collapse}
+		caption{background:var(--caption-bg);padding:14px 0;font-size:48px;color:var(--caption-color);font-weight:800}
+		thead th{background:var(--purple);color:#fff;padding:18px 10px;font-size:26px;text-align:center;border:6px solid #fff}
+		thead th[colspan]{font-size:34px}
+		thead th[rowspan]{font-size:30px}
+		tbody td{padding:14px 12px;font-size:20px;vertical-align:middle}
+		tbody tr:nth-child(odd) td{background:#d3d3d3}
+		tbody tr:nth-child(even) td{background:#ffeef4}
+		tbody td:first-child{text-align:left;font-weight:700;width:6%}
+		tbody td:nth-child(2){width:18%}
+		thead th:last-child, tbody td:last-child{width:30%;text-align:left}
+		/* center small rating cells */
+		tbody td:nth-child(n+3):nth-child(-n+6){text-align:center}
+		.center{text-align:center}
+	</style>
+</head>
+<body>
+	<!-- mock rating table -->
+	<table>
+		<caption>MockRatingTable</caption>
+		<thead>
+			<tr>
+				<th rowspan="2">Serial<br>Number</th>
+				<th rowspan="2">Student<br>Name</th>
+				<th colspan="4">MockRatings.</th>
+				<th rowspan="2">Remarks</th>
+			</tr>
+			<tr>
+				<th>HTML</th>
+				<th>CSS</th>
+				<th>JavaScript</th>
+				<th>React<br>JavaScript</th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td class="center">01.</td>
+				<td>Atharva</td>
+				<td class="center">1</td>
+				<td class="center">*</td>
+				<td class="center">1</td>
+				<td class="center">1</td>
+				<td>Improve presentations.</td>
+			</tr>
+			<tr>
+				<td class="center">02.</td>
+				<td>Yash</td>
+				<td class="center">*</td>
+				<td class="center">1</td>
+				<td class="center">1</td>
+				<td class="center">1</td>
+				<td>Be punctual to classes.</td>
+			</tr>
+			<tr>
+				<td class="center">03.</td>
+				<td>Ankita</td>
+				<td class="center">*</td>
+				<td class="center">1</td>
+				<td class="center">1</td>
+				<td class="center">1</td>
+				<td>Try to get *</td>
+			</tr>
+			<tr>
+				<td class="center">04.</td>
+				<td>Pawan</td>
+				<td class="center">1</td>
+				<td class="center">1</td>
+				<td class="center">1</td>
+				<td class="center">1</td>
+				<td>Be regular to classes.</td>
+			</tr>
+			<tr>
+				<td class="center">05.</td>
+				<td>Kanchan</td>
+				<td class="center">2</td>
+				<td class="center">2</td>
+				<td class="center">2</td>
+				<td class="center">-</td>
+				<td>Do not miss the class and improve deliverences.</td>
+			</tr>
+		</tbody>
+	</table>
+</body>
+</html>
+

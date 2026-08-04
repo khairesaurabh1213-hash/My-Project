@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>England Flag</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #f0f0f0;
+        }
+
+        .flag-container {
+            position: relative;
+            width: 600px; 
+            height: 400px;
+            background-color: white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Vertical red stripe (cross bar) */
+        .vertical-cross {
+            position: absolute;
+            width: 120px;
+            height: 100%;
+            background-color: #FF0000;
+            left: 50%;
+            transform: translateX(-50%);
+            top: 0;
+        }
+
+        /* Horizontal red stripe (cross bar) */
+        .horizontal-cross {
+            position: absolute;
+            width: 100%;
+            height: 80px;
+            background-color: #FF0000;
+            top: 50%;
+            transform: translateY(-50%);
+            left: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- England Flag (St. George's Cross) -->
+    <div class="flag-container">
+        <div class="vertical-cross"></div>
+        <div class="horizontal-cross"></div>
+    </div>
+</body>
+</html>
